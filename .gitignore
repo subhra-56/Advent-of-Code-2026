@@ -1,0 +1,26 @@
+# Advent of Code puzzle inputs & session cookies (do not commit per AoC guidelines)
+input.txt
+**/input.txt
+inputs/
+*.input
+.aoc_session
+session.cookie
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# C / C++
+*.exe
+*.out
+*.o
+*.obj
+a.out
+
+# OS & Editor
+.DS_Store
+Thumbs.db

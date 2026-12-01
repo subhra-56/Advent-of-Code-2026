@@ -1,0 +1,24 @@
+# AOC 2026
+
+My solutions for [Advent of Code 2026](https://adventofcode.com/2026).
+
+> **Note:** Per the Advent of Code guidelines, personal puzzle inputs (`input.txt`) and verbatim puzzle text are excluded from this repository.
+
+## Structure
+
+Each day lives in its own folder (e.g. `day01/`, `day02/`, ...):
+
+```text
+AOC 2026/
+├── .gitignore
+├── README.md
+└── day01/
+    ├── solution.py   # or solution.cpp, etc.
+    └── input.txt     # personal puzzle input (gitignored)
+```
+
+## Progress
+
+| Day | Stars | Link |
+| --- | :---: | ---- |
+| Day 01 | ⭐⭐ | [AoC 2026 Day 1](https://adventofcode.com/2026/day/1) |
