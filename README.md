@@ -22,3 +22,4 @@ AOC 2026/
 | Day | Stars | Link |
 | --- | :---: | ---- |
 | Day 01 | ⭐⭐ | [AoC 2026 Day 1](https://adventofcode.com/2026/day/1) |
+| Day 02 | ⭐⭐ | [AoC 2026 Day 2](https://adventofcode.com/2026/day/2) |
