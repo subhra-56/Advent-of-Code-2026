@@ -25,3 +25,4 @@ AOC 2026/
 | Day 02 | ⭐⭐ | [AoC 2026 Day 2](https://adventofcode.com/2026/day/2) |
 | Day 03 | ⭐⭐ | [AoC 2026 Day 3](https://adventofcode.com/2026/day/3) |
 | Day 04 | ⭐⭐ | [AoC 2026 Day 4](https://adventofcode.com/2026/day/4) |
+| Day 05 | ⭐⭐ | [AoC 2026 Day 5](https://adventofcode.com/2026/day/5) |
